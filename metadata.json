@@ -1,0 +1,8 @@
+{
+  "name": "Noor Al Masoomeen",
+  "description": "A dynamic Shia-based non-profit organization dedicated to healthcare, education, community support, and religious services, featuring Shia Jafari fiqh prayer times, calendar, and AI-powered Fiqh counseling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
